@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "topics": {
+    "t_welcome": {
+      "id": "t_welcome",
+      "title": "مرحباً بك / Welcome",
+      "parentId": null,
+      "content": "<p>هذا دفتر ملاحظاتك المحلي/<strong>My steek Notes</strong>.</p><p>Working offline, auto-saved in your browser.</p>",
+      "children": ["t_arabic", "t_english"],
+      "createdAt": 1730000000000,
+      "updatedAt": 1730000000000
+    },
+    "t_arabic": {
+      "id": "t_arabic",
+      "title": "ملاحظات عربية",
+      "parentId": "t_welcome",
+      "content": "<p>النصوص العربية تتجه من اليمين لليسار تلقائيًا.</p><p>يمكنك مزج <span style=\"color: var(--color-red);\">اللغة العربية والإنجليزية</span> في نفس السطر بدون تشويش.</p><ul><li>نقطة أولى بالعربية</li><li>نصيحة ثانية: التنسيق يُحفظ تلقائيًا</li></ul>",
+      "children": [],
+      "createdAt": 1730000100000,
+      "updatedAt": 1730000100000
+    },
+    "t_english": {
+      "id": "t_english",
+      "title": "Technical Notes",
+      "parentId": "t_welcome",
+      "content": "<p>Mixed <strong>Arabic + English</strong> in the same paragraph: ملاحظة تقنية عن <code>localStorage</code>.</p><pre dir=\"ltr\" style=\"text-align: left\">console.log('code block stays LTR and readable');</pre><p>Important: <span style=\"color: #f87171;\">red highlight</span> and <u>underline</u> work like Word.</p>",
+      "children": [],
+      "createdAt": 1730000200000,
+      "updatedAt": 1730000200000
+    }
+  },
+  "rootIds": ["t_welcome"],
+  "settings": {
+    "theme": "dark",
+    "language": "ar",
+    "font": "serif",
+    "fontSize": "normal"
+  },
+  "currentTopicId": "t_welcome",
+  "savedAt": 1730000200000
+}
